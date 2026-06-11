@@ -1,0 +1,5 @@
+print("Nhập họ và tên cá nhân : ")
+print("Nhập mã bệnh nhân : ")
+print("Nhập nhiệt độ cơ thể : ")
+print("Nhập nhịp tim : ")
+print("Nhập cân nặng : ")
